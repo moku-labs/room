@@ -13,7 +13,7 @@
         "@arethetypeswrong/core": "0.18.3",
         "@biomejs/biome": "2.4.16",
         "@cloudflare/workers-types": "4.20260621.1",
-        "@moku-labs/ci": "1.5.10",
+        "@moku-labs/ci": "1.5.12",
         "@moku-labs/common": "0.3.12",
         "@moku-labs/core": "1.7.6",
         "@moku-labs/worker": "0.20.11",
@@ -279,7 +279,7 @@
 
     "@loaderkit/resolve": ["@loaderkit/resolve@1.0.6", "", { "dependencies": { "@braidai/lang": "^1.0.0" } }, "sha512-G8FdIoF5CypfwmD9rl8BXod5HDn8JqB0CCNBXDTaRZ+yRYhARrrSToX1zg1zy9jX3zLqigsELwhT4gNtkdQAUg=="],
 
-    "@moku-labs/ci": ["@moku-labs/ci@1.5.10", "", { "bin": { "moku-release": "dist/release.mjs" } }, "sha512-uR3LCNNbBw5tJVbG0gfoSxnz8/nUy9+DLqwEQKZ4t9DYR4J4yTvCAD4lM+U1H9n1Qc2OlG6uJjxQ5H3FIdQNjQ=="],
+    "@moku-labs/ci": ["@moku-labs/ci@1.5.12", "", { "bin": { "moku-release": "dist/release.mjs" } }, "sha512-oEe0+Ae3bUJW12Rjj0hx6gSRZLHoV0zlvw87R+gGeCUTC54uoLpLBhqKEFZClUzqebr3C14EIW8e9E+H+Ac83Q=="],
 
     "@moku-labs/common": ["@moku-labs/common@0.3.12", "", { "peerDependencies": { "@moku-labs/core": "^1.7.1" } }, "sha512-Re8TCuQCBT+uCmgosn5OWQ7qi4H/uWPl5gGPgIjKVMVAZk9n6HNEBKi5k7Z2YnfahOwLhjNC1ZQDwKybAWIXug=="],
 
