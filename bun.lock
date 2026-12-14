@@ -14,9 +14,9 @@
         "@biomejs/biome": "2.4.16",
         "@cloudflare/workers-types": "4.20260621.1",
         "@moku-labs/ci": "1.5.12",
-        "@moku-labs/common": "0.3.12",
+        "@moku-labs/common": "0.3.13",
         "@moku-labs/core": "1.7.6",
-        "@moku-labs/worker": "0.20.11",
+        "@moku-labs/worker": "0.20.12",
         "@playwright/test": "1.61.0",
         "@types/bun": "1.4.2",
         "@types/qrcode": "1.5.6",
@@ -281,11 +281,11 @@
 
     "@moku-labs/ci": ["@moku-labs/ci@1.5.12", "", { "bin": { "moku-release": "dist/release.mjs" } }, "sha512-oEe0+Ae3bUJW12Rjj0hx6gSRZLHoV0zlvw87R+gGeCUTC54uoLpLBhqKEFZClUzqebr3C14EIW8e9E+H+Ac83Q=="],
 
-    "@moku-labs/common": ["@moku-labs/common@0.3.12", "", { "peerDependencies": { "@moku-labs/core": "^1.7.1" } }, "sha512-Re8TCuQCBT+uCmgosn5OWQ7qi4H/uWPl5gGPgIjKVMVAZk9n6HNEBKi5k7Z2YnfahOwLhjNC1ZQDwKybAWIXug=="],
+    "@moku-labs/common": ["@moku-labs/common@0.3.13", "", { "peerDependencies": { "@moku-labs/core": "^1.7.1" } }, "sha512-Kx+sybLOTiPYNdfoN7pLssd+fGu8hc8rhqP23Glw6a7QD1KQj8PdqOq671U7XxhLSmDeUzVqKArDtmhDvXk3nA=="],
 
     "@moku-labs/core": ["@moku-labs/core@1.7.6", "", {}, "sha512-CdCxX/9zwJ9Czv45I/CmDuV8sV1r9uiOSfUzckD3MZC8eumO1QcT4PY4yiSXd0zspsTgdsntFxfDHkUUYVp5Iw=="],
 
-    "@moku-labs/worker": ["@moku-labs/worker@0.20.11", "", { "peerDependencies": { "@moku-labs/common": "^0.3.11", "@moku-labs/core": "^1.7.1", "wrangler": ">=3" }, "optionalPeers": ["wrangler"] }, "sha512-MwV1GS5UXdmxr0kte/K7/SLzuoHGQRvRLMse8PhWMeDLzxRdFPDfkWb/8wCdsI0n/vQAjKIDpPRQP3PQ48V52Q=="],
+    "@moku-labs/worker": ["@moku-labs/worker@0.20.12", "", { "peerDependencies": { "@moku-labs/common": "^0.3.11", "@moku-labs/core": "^1.7.1", "wrangler": ">=3" }, "optionalPeers": ["wrangler"] }, "sha512-eY+6pVfVKC35HXw7bmTdI16EGrl4bUxpdhxOISfiVJbJXKHy0md1pV1k5ZchwLrX2myT9AQKBRDn4pwsntIvEg=="],
 
     "@napi-rs/wasm-runtime": ["@napi-rs/wasm-runtime@1.1.5", "", { "dependencies": { "@tybys/wasm-util": "^0.10.2" }, "peerDependencies": { "@emnapi/core": "^1.7.1", "@emnapi/runtime": "^1.7.1" } }, "sha512-AWPoBRJ9tsnVhor4sjO7rkni+7p+2IAEFj6cx06UgP10jkQHqay/36uRV/bFkgrh18D9vb4cr8Q0Pthskgzy+Q=="],
 
